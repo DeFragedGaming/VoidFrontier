@@ -1,0 +1,13 @@
+{
+  "itemGroup.voidfrontier": "Example Mod Tab",
+  "block.voidfrontier.example_block": "Example Block",
+  "item.voidfrontier.example_item": "Example Item",
+
+  "voidfrontier.configuration.title": "voidfrontier Configs",
+  "voidfrontier.configuration.section.voidfrontier.common.toml": "voidfrontier Configs",
+  "voidfrontier.configuration.section.voidfrontier.common.toml.title": "voidfrontier Configs",
+  "voidfrontier.configuration.items": "Item List",
+  "voidfrontier.configuration.logDirtBlock": "Log Dirt Block",
+  "voidfrontier.configuration.magicNumberIntroduction": "Magic Number Text",
+  "voidfrontier.configuration.magicNumber": "Magic Number"
+}

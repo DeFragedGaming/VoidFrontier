@@ -1,0 +1,25 @@
+VoidFrontier - Minecraft Mod
+Copyright (c) 2025 DeFragedGaming
+GitHub: https://github.com/DeFragedGaming
+
+All Rights Reserved.
+
+Permission is NOT granted to copy, modify, distribute, sublicense, or sell
+any part of this software or its source code. You MAY NOT claim this mod
+or its content as your own or use it in derivative works without explicit
+written permission from the author, DeFragedGaming.
+
+You MAY:
+- Download and play this mod for personal, non-commercial use.
+- Share this mod in its original, unmodified form, provided proper
+  credit is given to DeFragedGaming.
+
+You MAY NOT:
+- Modify the mod, its assets, or source code in any way.
+- Redistribute or host the mod without explicit permission.
+- Sell, license, or otherwise monetize this mod.
+- Claim authorship of this mod or any of its assets.
+
+Contact & Info:
+DeFragedGaming
+GitHub: https://github.com/DeFragedGaming
